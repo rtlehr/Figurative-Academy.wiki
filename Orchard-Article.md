@@ -6,25 +6,25 @@ Used to display an article
 
 ```
 .headerImage
-  {
+{
     width: 100%;
     padding-bottom: 56.25%;  
     margin-bottom: -28%;
 
-  }
+}
 
 .headerImage div
-  {
+{
     width: 100%;
     padding-bottom: 56.25%;  
     margin-bottom: -28%;
     background-image: url('/$cck->getValue('orchard_header_image');');
     background-repeat: no-repeat;
     background-size: cover;
-  }
+}
 
-  .orchardArticle h2
-  {
+.orchardArticle h2
+{
     margin: 0.75rem 0 0;
-  }
+}
 ```
