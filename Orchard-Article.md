@@ -33,3 +33,11 @@ provides the CSS needed to layout the page fields
 }
 ```
 **url('/$cck->getValue('orchard_header_image');** - is provided by Orchard Header Image Field
+
+**1 - ** DEFAULT / DEFAULT
+
+**2 - ** DEFAULT / DEFAULT
+
+**3 - ** DEFAULT / DEFAULT
+
+**4 - ** DEFAULT / DEFAULT
