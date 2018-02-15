@@ -44,10 +44,60 @@ provides the CSS needed to layout the page fields
 ```
 **url('/$cck->getValue('orchard_header_image');** - is provided by Orchard Header Image Field
 
-**1 -** DEFAULT / DEFAULT
+**1 -** BLANK / BLANK
 
-**2 -** DEFAULT / DEFAULT
+**2 -** None / None
 
-**3 -** DEFAULT / DEFAULT
+**3 -** Default / BLANK
 
-**4 -** DEFAULT / DEFAULT
+**4 -** Public / None
+
+**Div Start** - (Div)
+
+**1 -** BLANK / BLANK
+
+**2 -** None / None
+
+**3 -** Default / orchardArticle
+
+**4 -** Public / None
+
+**Div Start(2)** - (Div)
+
+**1 -** BLANK / BLANK
+
+**2 -** None / None
+
+**3 -** Default / headerImage row-fluid
+
+**4 -** Public / None
+
+**Div Start(3)** - (Div)
+
+**1 -** BLANK / BLANK
+
+**2 -** None / None
+
+**3 -** Default / headerImage span12
+
+**4 -** Public / None
+
+**Div End (3) - (Div)
+
+**1 -** BLANK / BLANK
+
+**2 -** None / None
+
+**3 -** Default / BLANK
+
+**4 -** Public / None
+
+**Div End (2) - (Div)
+
+**1 -** BLANK / BLANK
+
+**2 -** None / None
+
+**3 -** Default / BLANK
+
+**4 -** Public / None
