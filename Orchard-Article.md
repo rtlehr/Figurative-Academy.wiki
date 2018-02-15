@@ -110,7 +110,7 @@ Title of the Article
 **1 -** BLANK / BLANK
 
 **2 -** None / Heading
-* Heading = H2
+> Heading = H2
 
 **3 -** Default / BLANK
 
