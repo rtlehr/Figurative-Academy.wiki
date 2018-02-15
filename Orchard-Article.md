@@ -102,15 +102,35 @@ provides the CSS needed to layout the page fields
 
 **4 -** Public / None
 
-
 **Article Title** - (Text)
 
-Title of the Article
+**1 -** Title / BLANK
+
+**2 -** None / Heading
+> Heading = H2
+
+**3 -** Default / BLANK
+
+**4 -** Public / None
+
+
+**Article Aurthor** - (Text)
 
 **1 -** BLANK / BLANK
 
-**2 -** None / Heading
-     Heading = H2
+**2 -** None / HTML
+> HTML = \<strong\>Written By: \*value\*\</strong\>
+
+**3 -** Default / BLANK
+
+**4 -** Public / None
+
+**Article Fulltext** - (Wysiwyg Editor)
+
+**1 -** BLANK / BLANK
+
+**2 -** None / HTML
+> HTML = \<strong\>Written By: \*value\*\</strong\>
 
 **3 -** Default / BLANK
 
