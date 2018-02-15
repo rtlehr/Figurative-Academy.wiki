@@ -2,7 +2,9 @@ Used to display an article
 
 ## Fields
 
-### Orchard Article CSS
+### Main Body
+
+**Orchard Article CSS**
 
 provides the CSS needed to layout the page fields
 
