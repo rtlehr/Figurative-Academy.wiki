@@ -94,10 +94,24 @@ provides the CSS needed to layout the page fields
 
 **Div End (2)** - (Div)
 
-> **1 -** BLANK / BLANK
+**1 -** BLANK / BLANK
 
-> **2 -** None / None
+**2 -** None / None
 
-> **3 -** Default / BLANK
+**3 -** Default / BLANK
 
-> **4 -** Public / None
+**4 -** Public / None
+
+
+**Article Title** - (Text)
+
+Title of the Article
+
+**1 -** BLANK / BLANK
+
+**2 -** None / Heading
+* Heading = H2
+
+**3 -** Default / BLANK
+
+**4 -** Public / None
