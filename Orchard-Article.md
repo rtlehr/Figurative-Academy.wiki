@@ -2,7 +2,7 @@ content
 
 ### Orchard Article CSS
 
-`
+```
 .headerImage
   {
     width: 100%;
@@ -25,4 +25,4 @@ content
   {
     margin: 0.75rem 0 0;
   }
-`
+```
