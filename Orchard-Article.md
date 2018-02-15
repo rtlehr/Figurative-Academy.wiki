@@ -8,6 +8,8 @@ Used to display an article
 
 **SEBLOD Form & List Pack (2 plug-ins)** - [https://www.seblod.com/store/extensions/8538](https://www.seblod.com/store/extensions/8538)
 
+**SEBLOD Fields** - https://www.seblod.com/store/extensions/19160
+
 ## Fields
 
 ### Main Body
