@@ -4,6 +4,8 @@ Used to display an article
 
 ### Orchard Article CSS
 
+provides the CSS needed to layout the page fields
+
 ```
 .headerImage
 {
