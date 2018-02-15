@@ -82,7 +82,7 @@ provides the CSS needed to layout the page fields
 
 **4 -** Public / None
 
-**Div End (3) - (Div)
+**Div End (3)** - (Div)
 
 **1 -** BLANK / BLANK
 
@@ -92,12 +92,12 @@ provides the CSS needed to layout the page fields
 
 **4 -** Public / None
 
-**Div End (2) - (Div)
+**Div End (2)** - (Div)
 
-**1 -** BLANK / BLANK
+     **1 -** BLANK / BLANK
 
-**2 -** None / None
+     **2 -** None / None
 
-**3 -** Default / BLANK
+     **3 -** Default / BLANK
 
-**4 -** Public / None
+     **4 -** Public / None
