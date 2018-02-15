@@ -59,84 +59,118 @@ provides the CSS needed to layout the page fields
 
 **Div Start** - (Div)
 
-**1 -** BLANK / BLANK
+1 | Blank | Blank
+---- | ---- | -----
 
-**2 -** None / None
+2 | None | None
+---- | ---- | -----
 
-**3 -** Default / orchardArticle
+3 | Default | orchardArticle
+---- | ---- | -----
 
-**4 -** Public / None
+4 | Public | None
+---- | ---- | -----
 
 **Div Start(2)** - (Div)
 
-**1 -** BLANK / BLANK
 
-**2 -** None / None
+1 | Blank | Blank
+---- | ---- | -----
 
-**3 -** Default / headerImage row-fluid
+2 | None | None
+---- | ---- | -----
 
-**4 -** Public / None
+3 | Default | headerImage row-fluid
+---- | ---- | -----
+
+4 | Public | None
+---- | ---- | -----
+
 
 **Div Start(3)** - (Div)
 
-**1 -** BLANK / BLANK
+1 | Blank | Blank
+---- | ---- | -----
 
-**2 -** None / None
+2 | None | None
+---- | ---- | -----
 
-**3 -** Default / headerImage span12
+3 | Default | headerImage span12
+---- | ---- | -----
 
-**4 -** Public / None
+4 | Public | None
+---- | ---- | -----
+
 
 **Div End (3)** - (Div)
 
-**1 -** BLANK / BLANK
+1 | Blank | Blank
+---- | ---- | -----
 
-**2 -** None / None
+2 | None | None
+---- | ---- | -----
 
-**3 -** Default / BLANK
+3 | Default | Blank
+---- | ---- | -----
 
-**4 -** Public / None
+4 | Public | None
+---- | ---- | -----
 
 **Div End (2)** - (Div)
 
-**1 -** BLANK / BLANK
+1 | Blank | Blank
+---- | ---- | -----
 
-**2 -** None / None
+2 | None | None
+---- | ---- | -----
 
-**3 -** Default / BLANK
+3 | Default | Blank
+---- | ---- | -----
 
-**4 -** Public / None
+4 | Public | None
+---- | ---- | -----
 
 **Article Title** - (Text)
 
-**1 -** Title / BLANK
+1 | Blank | Blank
+---- | ---- | -----
 
-**2 -** None / Heading
-> Heading = H2
+2 | None | Heading
+---- | ---- | -----
+&nbsp; | &nbsp; | Heading = H2
 
-**3 -** Default / BLANK
+3 | Default | Blank
+---- | ---- | -----
 
-**4 -** Public / None
+4 | Public | None
+---- | ---- | -----
 
 
 **Article Aurthor** - (Text)
 
-**1 -** BLANK / BLANK
+1 | Blank | Blank
+---- | ---- | -----
 
-**2 -** None / HTML
-> HTML = \<strong\>Written By: \*value\*\</strong\>
+2 | None | HTML
+---- | ---- | -----
+&nbsp; | &nbsp; | HTML = \<strong\>Written By: \*value\*\</strong\>
 
-**3 -** Default / BLANK
+3 | Default | Blank
+---- | ---- | -----
 
-**4 -** Public / None
+4 | Public | None
+---- | ---- | -----
 
 **Article Fulltext** - (Wysiwyg Editor)
 
-**1 -** BLANK / BLANK
+1 | Blank | Blank
+---- | ---- | -----
 
-**2 -** None / HTML
-> HTML = \<strong\>Written By: \*value\*\</strong\>
+2 | None | None
+---- | ---- | -----
 
-**3 -** Default / BLANK
+3 | Default | Blank
+---- | ---- | -----
 
-**4 -** Public / None
+4 | Public | None
+---- | ---- | -----
