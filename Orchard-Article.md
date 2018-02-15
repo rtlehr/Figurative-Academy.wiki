@@ -30,3 +30,4 @@ provides the CSS needed to layout the page fields
     margin: 0.75rem 0 0;
 }
 ```
+**url('/$cck->getValue('orchard_header_image');** - is provided by Orchard Header Image Field
