@@ -1,4 +1,6 @@
-content
+Used to display an article
+
+## Fields
 
 ### Orchard Article CSS
 
