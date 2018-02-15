@@ -1,5 +1,13 @@
 Used to display an article
 
+## Additional Plug-ins needed
+
+**Code Pack (5 plug-ins)** - [https://www.seblod.com/store/extensions/1854](https://www.seblod.com/store/extensions/1854)
+
+**Joomla! Article** - [https://www.seblod.com/store/extensions/40326](https://www.seblod.com/store/extensions/40326)
+
+**SEBLOD Form & List Pack (2 plug-ins)** - [https://www.seblod.com/store/extensions/8538](https://www.seblod.com/store/extensions/8538)
+
 ## Fields
 
 ### Main Body
